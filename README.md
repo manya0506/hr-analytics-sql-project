@@ -29,6 +29,6 @@ This project focuses on analyzing employee data using SQL to derive key HR insig
 - Employees with low attendance often show lower performance ratings
 
 ## How to Run the Project
-1. Import the provided CSV files into respective tables
-2. Execute queries from `hr_analytics_project.sql`
-3. Analyze outputs for HR insights
+- Import the provided CSV files into respective tables
+- Execute queries from `hr_analytics_project.sql`
+- Analyze outputs for HR insights
